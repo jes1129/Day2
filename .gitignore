@@ -23,3 +23,7 @@ wheels/
 *.egg
 .env
 .DS_Store
+
+# SQLite local database
+*.db
+*.sqlite3
